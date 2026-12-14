@@ -214,19 +214,16 @@ pub.dev. https://pub.dev/packages/flutter_riverpod
 ## Colaboración
 
 El proyecto lo desarrollé de forma individual, así que la parte de colaboración
-se organizó como un flujo de trabajo serio alrededor del repositorio: la rama
-`main` está protegida (no acepta pushes directos, exige un Pull Request con una
-aprobación y que el workflow `Flutter / build` pase), y todo cambio que yo
-mismo proponga entra por rama e issue siguiendo el proceso de
+se organizó como un flujo de trabajo serio alrededor del repositorio. La rama
+`main` está protegida con un ruleset: no acepta pushes directos, exige Pull
+Request y que el workflow `Flutter / build` pase en verde. Las plantillas de
+issue y PR, el proceso de seis pasos y las reglas de calidad están en
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Para dejar el flujo demostrado y no vacío, abrí un issue de mejora contra el
-propio repositorio y lo resolví con un Pull Request separado de `main`, con
-revisión antes del merge:
-
-| Pull Request | Issue | Tipo | Qué cambió |
-| --- | --- | --- | --- |
-| PR_PROPIO | ISSUE_PROPIO | Funcional | PENDIENTE |
+Con `main` protegida, cualquier mejora nueva entra por rama e issue, con
+capturas antes y después y el issue enlazado. Los Pull Requests con mejoras de
+calidad quedaron como trabajo pendiente después de la entrega y se completan
+siguiendo ese mismo flujo.
 
 ## Uso de IA
 
