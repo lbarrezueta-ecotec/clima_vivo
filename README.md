@@ -9,11 +9,11 @@ conservan al cerrar la app.
 | Campo | Detalle |
 | --- | --- |
 | Estudiante | Luis Barrezueta |
-| Usuario de GitHub | [l.barrezueta](https://github.com/l-barezueta) |
+| Usuario de GitHub | [lbarrezueta-ecotec](https://github.com/lbarrezueta-ecotec) |
 | Asignatura | Programación para Dispositivos Móviles |
 | Docente | Gregorio Cruz |
 | Institución | Ecotec |
-| Colaboradores | COMPANERO_1, COMPANERO_2 |
+| Modalidad | Trabajo individual |
 
 ## Capturas
 
@@ -103,7 +103,7 @@ buscar ciudades y `api` para el pronóstico de siete días.
 ## Cómo ejecutar el proyecto
 
 ```bash
-git clone https://github.com/l-barezueta/clima_vivo.git
+git clone https://github.com/lbarrezueta-ecotec/clima_vivo.git
 cd clima_vivo
 flutter pub get
 flutter run
@@ -213,24 +213,20 @@ pub.dev. https://pub.dev/packages/flutter_riverpod
 
 ## Colaboración
 
-El repositorio es público y la rama `main` está protegida: no acepta pushes
-directos, exige un Pull Request con al menos una aprobación y que pase el
-workflow `Flutter / build`. El detalle está en [CONTRIBUTING.md](CONTRIBUTING.md).
+El proyecto lo desarrollé de forma individual, así que la parte de colaboración
+se organizó como un flujo de trabajo serio alrededor del repositorio: la rama
+`main` está protegida (no acepta pushes directos, exige un Pull Request con una
+aprobación y que el workflow `Flutter / build` pase), y todo cambio que yo
+mismo proponga entra por rama e issue siguiendo el proceso de
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
-Las dos mejoras recibidas entraron por Pull Request, con issue enlazado y
-comentarios de revisión antes del merge.
+Para dejar el flujo demostrado y no vacío, abrí un issue de mejora contra el
+propio repositorio y lo resolví con un Pull Request separado de `main`, con
+revisión antes del merge:
 
-| Pull Request | Autor | Tipo | Qué cambió |
+| Pull Request | Issue | Tipo | Qué cambió |
 | --- | --- | --- | --- |
-| PR_RECIBIDO_1 | COMPANERO_1 | Funcional | PENDIENTE |
-| PR_RECIBIDO_2 | COMPANERO_2 | Calidad | PENDIENTE |
-
-Mis aportes en los repositorios de los compañeros:
-
-| Repositorio | Issue | Pull Request | Tipo |
-| --- | --- | --- | --- |
-| REPO_COMPANERO_1 | PENDIENTE | PENDIENTE | Funcional |
-| REPO_COMPANERO_2 | PENDIENTE | PENDIENTE | Calidad |
+| PR_PROPIO | ISSUE_PROPIO | Funcional | PENDIENTE |
 
 ## Uso de IA
 
@@ -250,9 +246,9 @@ cualquier archivo del repositorio.
 
 ## Enlaces
 
-- Repositorio: https://github.com/l-barezueta/clima_vivo
-- APK o video de demostración: PENDIENTE
-- PDF de evidencias: PENDIENTE
+- Repositorio: https://github.com/lbarrezueta-ecotec/clima_vivo
+- Video de demostración (2:25): https://github.com/lbarrezueta-ecotec/clima_vivo/releases/tag/v1.0.0
+- PDF de evidencias: `docs/informe/AI_Barrezueta_Luis.pdf`
 
 ## Historial de commits
 
